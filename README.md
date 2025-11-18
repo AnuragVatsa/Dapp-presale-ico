@@ -39,8 +39,6 @@ npm run dev
 3. **Confirm Transaction** in MetaMask.
 4. **View Presale Progress** on the dashboard..
 
-## 🌐 Live Demo
-[Live DApp](https://neo-presale.vercel.app/)
 
 ## 🤝 Contributing
 1. Fork the project.
@@ -53,6 +51,4 @@ npm run dev
 This project is licensed under the **MIT License**.
 
 ---
-
-**Made with 💙 by Rakib Hossain**
 
